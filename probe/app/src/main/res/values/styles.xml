@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="ProbeTheme" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#060708</item>
+        <item name="android:colorBackground">#060708</item>
+        <item name="android:statusBarColor">#060708</item>
+        <item name="android:navigationBarColor">#060708</item>
+        <item name="android:textColorPrimary">#B8B2A6</item>
+        <item name="android:textColorSecondary">#8A847A</item>
+    </style>
+</resources>

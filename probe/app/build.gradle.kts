@@ -1,0 +1,47 @@
+plugins {
+    id("com.android.application")
+    id("org.jetbrains.kotlin.android")
+}
+
+android {
+    namespace = "com.nightdash.probe"
+    compileSdk = 34
+
+    defaultConfig {
+        applicationId = "com.nightdash.probe"
+        minSdk = 23
+        targetSdk = 33
+        versionCode = 1
+        versionName = "0.1.0"
+    }
+
+    buildTypes {
+        release {
+            isMinifyEnabled = false
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
+    lint {
+        abortOnError = true
+        warningsAsErrors = false
+    }
+}
+
+dependencies {
+    // Zero runtime / AndroidX / third-party libraries in the APK.
+    // Test-only dependency so ./gradlew test runs JVM checks for ProbeSpec.
+    testImplementation("junit:junit:4.13.2")
+}
