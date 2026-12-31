@@ -1,0 +1,20 @@
+{
+  "id": "e200",
+  "name": "Mercedes E200, W211",
+  "defaultColour": "black",
+  "lamps": "lamps.webp",
+  "colours": [
+    {
+      "id": "black",
+      "label": "Black",
+      "swatch": "#0B0C0D",
+      "file": "black.webp"
+    },
+    {
+      "id": "silver",
+      "label": "Silver",
+      "swatch": "#7B7F80",
+      "file": "silver.webp"
+    }
+  ]
+}
